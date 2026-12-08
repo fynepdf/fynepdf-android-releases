@@ -11,6 +11,7 @@ Official **Play-signed universal APK** releases, SHA-256 checksums, and release 
 
 ## Download
 
+- **Google Play Store (recommended, ~26 MB install):** [Get FynePDF on Google Play](https://play.google.com/store/apps/details?id=com.fynepdf.app)
 - **GitHub Releases (recommended for Obtainium & direct APK):** [Download the latest APK](https://github.com/fynepdf/fynepdf-android-releases/releases/latest)
 - **Official Android download page:** [fynepdf.com/download/android](https://fynepdf.com/download/android)
 - **Direct CDN mirror (v1.0.0):** [`FynePDF-1.0.0.apk`](https://downloads.fynepdf.com/android/FynePDF-1.0.0.apk)
@@ -86,6 +87,6 @@ These fingerprints match [`https://fynepdf.com/.well-known/assetlinks.json`](htt
 - **Security reports:** Please report privately per our [security policy](https://github.com/fynepdf/.github/blob/main/SECURITY.md)
 - **Support:** [support@fynepdf.com](mailto:support@fynepdf.com)
 
-[Website](https://fynepdf.com) · [Download Hub](https://fynepdf.com/download) · [X](https://x.com/fynepdf) · [LinkedIn](https://www.linkedin.com/company/fynepdf) · [Reddit](https://www.reddit.com/r/fynepdf/)
+[Website](https://fynepdf.com) · [Google Play](https://play.google.com/store/apps/details?id=com.fynepdf.app) · [Download Hub](https://fynepdf.com/download) · [X](https://x.com/fynepdf) · [LinkedIn](https://www.linkedin.com/company/fynepdf) · [Reddit](https://www.reddit.com/r/fynepdf/)
 
 <sub>Made in Bharatpur, Nepal.</sub>
